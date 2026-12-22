@@ -1,0 +1,11 @@
+﻿{
+    "type":  "warn",
+    "rule":  "ATTRMATCHCODE",
+    "primitives":  [
+                       {
+                           "primitiveId":  "7497801bae844c68",
+                           "sheet":  "69f91bc791bb709d",
+                           "name":  "R9($1I169)"
+                       }
+                   ]
+}

@@ -72,3 +72,7 @@
    - 启动前必须先打开并激活目标 PCB 文档，否则报 `DOCUMENT_NOT_ACTIVE`。
 9. **文件/图片返回**：通过 `FileReader.readAsDataURL(blob)` 转 base64 落盘到本地目录（切勿在 JSON 里直接返回 `Blob`/`File`）。
 10. **会话收尾**：用 `session close --session <id> --destroy` 关闭自己打开的窗口；绝不 `abort` / `close` 用户的 `origin:user` 窗口，绝不随意运行 `stop`。
+11. **`sch_SourcePrimitiveText.add` 参数名是 `text`（不是 `content`）**：传 `content` 会静默失败或报错，必须传 `{ projectId, schematicName, pageName, text, x, y }`。
+12. **警惕 `sch_SourcePrimitiveComponent.update` 丢失器件绑定**：在 v4.1.128 上仅传 `{ primitiveId, x, y }` 调用 `update` 后，DRC 曾报出 `MISSDEVICE` + `MISSFOOTPRINT`。如需移动已放置器件，优先通过画布 API 移动，或在重绘脚本中删除并重新 `add`。
+13. **`SHOWDANDLING` 警告不容忽视**：实测曾成功揪出 `Q1.E (Q2_B)` 与 `Q2.C (Q_COLL)` 的垂直短桩恰好在末端 `y=375` 相触并网的隐蔽短路！**每一条 `SHOWDANDLING` 都必须追查到底**。
+14. **ONLINE 模式下 `getByLcscIds` 与 `Board1` 冷启动**：刚 `openProject` 后 `getByLcscIds(cid)` 可能短暂为空，传入 `sysLib` 更稳（且单 ID 返回单个对象而非数组）；云端新建工程后 `getAllBoardsInfo()` 可能尚未同步出默认 `Board1`，建完后务必查重并清理游离图页。
