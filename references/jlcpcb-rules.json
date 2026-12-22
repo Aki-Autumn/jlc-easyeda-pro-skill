@@ -1,0 +1,138 @@
+{
+  "$comment": "嘉立创官网（jlc.com / jlc-smt.com / jlcpcb.com）与 JLCEDA Pro 实测默认值整合的机器可读规范基准。数值仅作默认/下限门禁，实际制造仍以官网最新工艺页和板载 live 规则为准。",
+  "updatedAt": "2026-12-22",
+  "sources": [
+    "https://www.jlc.com/",
+    "https://www.jlc-smt.com/",
+    "https://jlcpcb.com/capabilities/pcb-capabilities",
+    "https://prodocs.lceda.cn/"
+  ],
+  "pcbManufacturingMin": {
+    "traceWidthMm": {
+      "doubleLayer_1oz": 0.10,
+      "doubleLayer_1oz_recommendedMin": 0.15,
+      "multilayer_1oz": 0.09,
+      "multilayer_bga_local": 0.076,
+      "copper_2oz": 0.16,
+      "copper_2_5oz": 0.20,
+      "copper_3_5oz": 0.25,
+      "copper_4_5oz": 0.30
+    },
+    "traceSpacingMm": {
+      "doubleLayer_1oz": 0.10,
+      "doubleLayer_1oz_recommendedMin": 0.15,
+      "multilayer_1oz": 0.09,
+      "copper_2oz": 0.16
+    },
+    "via": {
+      "minDrillMm_2plusLayer": 0.15,
+      "minDrillMm_1Layer": 0.30,
+      "recommendedDrillMm": 0.30,
+      "minPadMm": 0.25,
+      "recommendedPadMm_2Layer": 0.60,
+      "minAnnularRingMm": 0.05,
+      "recommendedAnnularRingMm": 0.13,
+      "holeToHoleMinMm": 0.30,
+      "holeToTraceMinMil_2Layer": 4,
+      "holeToTraceMinMil_Multilayer": 3.5,
+      "freeViaInPadMinLayers": 6,
+      "viaInPadDrillRangeMm": [0.15, 0.50]
+    },
+    "solderMaskDamMm": {
+      "green_1oz": 0.10,
+      "blackOrWhite_1oz": 0.13,
+      "copper_2oz": 0.20
+    },
+    "edgeClearanceMm": {
+      "cncRoutedCopper": 0.30,
+      "cncRoutedCopperFloor": 0.20,
+      "vcutCopper": 0.40,
+      "stampHoleCopper": 0.20,
+      "componentToEdgeFloor": 0.50,
+      "componentToEdgeRecommended": 1.00,
+      "componentToVcut": 1.50
+    },
+    "slotMinWidthMm": {
+      "plated": 0.50,
+      "nonPlated_fr4": 1.00,
+      "nonPlated_aluminum": 1.60,
+      "minLengthToWidthRatio": 2.0
+    },
+    "silkscreen": {
+      "minLineWidthMm": 0.15,
+      "recommendedLineWidthMm": 0.20,
+      "minTextHeightMm": 1.00,
+      "minTextHeightFloorMm": 0.80,
+      "padToSilkMinMm": 0.15
+    }
+  },
+  "recommendedNetClassWidthsMm": {
+    "signal": 0.15,
+    "signalComfortable": 0.20,
+    "powerBranch_100_500mA": 0.25,
+    "powerTrunk_500mA_1A": 0.40,
+    "highCurrent_1A": 0.50,
+    "current_1_2A": 1.00,
+    "current_2_5A": 2.00
+  },
+  "smtAssembly": {
+    "preferBasicLibrary": true,
+    "rejectPseudoLcscPrefix": "C99",
+    "spacingMm": {
+      "smdToSmdMin": 0.20,
+      "smdToSmdRecommended": 0.30,
+      "smdToLargePart": 1.00,
+      "smdToThroughHoleMin": 0.50,
+      "smdToConnectorStressZone": 3.00,
+      "metalBodyToAny": 1.00
+    },
+    "fiducial": {
+      "minCountPerSide": 3,
+      "asymmetricDistribution": true,
+      "copperDiameterMm": 1.0,
+      "solderMaskOpeningMm": 2.0,
+      "keepoutRadiusMm": 3.0,
+      "centerToEdgeMinMm": 3.85,
+      "localFiducialPitchThresholdMm": 0.65
+    },
+    "processRail": {
+      "recommendedWidthMm": 5.0,
+      "panelizedWidthMm": 8.0,
+      "minWidthMm": 3.0,
+      "toolingHoleDiameterMm": 2.0,
+      "toolingHoleEdgeMinMm": 1.5
+    }
+  },
+  "jlcEdaLiveDefaultRulesMil": {
+    "doubleLayer": {
+      "trackWidthDefault": 10,
+      "trackWidthMin": 5,
+      "trackToTrack": 4,
+      "trackToPad": 6,
+      "viaDrillDefault": 12,
+      "viaDrillMin": 12,
+      "viaPadDefault": 24,
+      "viaPadMin": 20,
+      "copperToEdge": 10
+    },
+    "multilayer": {
+      "trackWidthDefault": 10,
+      "trackWidthMin": 4,
+      "trackToTrack": 4,
+      "trackToPad": 6,
+      "viaDrillDefault": 12,
+      "viaDrillMin": 8,
+      "viaPadDefault": 24,
+      "viaPadMin": 12,
+      "copperToEdge": 10
+    }
+  },
+  "schematic": {
+    "unit": "raw (0.01 inch = 0.254 mm), y-UP",
+    "hardGridRaw": 5,
+    "layoutGridRaw": 10,
+    "stubLengthRecommendedRaw": [20, 30],
+    "decouplingCapMaxDistMil_2Layer": 150,
+    "decouplingCapTargetDistMil_2Layer": 100
+  }
+}
