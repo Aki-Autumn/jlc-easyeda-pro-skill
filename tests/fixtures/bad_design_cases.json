@@ -1,0 +1,41 @@
+{
+  "name": "故意注入违规项的反例测试板",
+  "layers": 2,
+  "copperOz": 1,
+  "solderMaskColor": "black",
+  "power": {
+    "type": "1S_LiIon",
+    "vMin": 3.0,
+    "vNom": 3.7,
+    "vMax": 4.2
+  },
+  "usbTypeC": {
+    "present": true,
+    "cc1PullDownKOhm": 10,
+    "cc2PullDownKOhm": null
+  },
+  "batteryProtection": {
+    "present": true,
+    "ic": "DW01A + FS8205A",
+    "bNegShortedToGnd": true
+  },
+  "pcb": {
+    "minTraceWidthMm": 0.08,
+    "minTraceSpacingMm": 0.08,
+    "minViaDrillMm": 0.12,
+    "minViaPadMm": 0.20,
+    "unpluggedViaInNormalSmdPad": true,
+    "minSolderMaskDamMm": 0.08,
+    "edgeMode": "vcut",
+    "copperToEdgeMm": 0.20,
+    "silkLineWidthMm": 0.10,
+    "silkTextHeightMm": 0.50,
+    "padToSilkMm": 0.05
+  },
+  "bom": [
+    { "designator": "U1", "mpn": "TP4056", "lcsc": "C9900002169", "value": "TP4056", "partClass": "Extended Part" },
+    { "designator": "U3", "mpn": "NE555DR", "lcsc": "C46749", "value": "NE555", "partClass": "Basic Part" },
+    { "designator": "R99", "mpn": "0805W8F330LT5E", "lcsc": "C52548", "value": "330mΩ", "ohms": 33, "partClass": "Basic Part" },
+    { "designator": "LED1", "mpn": "NCD0805R1", "lcsc": "C84256", "value": "Red", "partClass": "Basic Part", "anodePin": "1", "cathodePin": "2" }
+  ]
+}

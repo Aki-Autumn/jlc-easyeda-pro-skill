@@ -1,0 +1,68 @@
+{
+  "name": "锂电池555呼吸灯板_TypeC充电 (正例)",
+  "layers": 2,
+  "copperOz": 1,
+  "solderMaskColor": "green",
+  "power": {
+    "type": "1S_LiIon",
+    "vMin": 3.0,
+    "vNom": 3.7,
+    "vMax": 4.2
+  },
+  "usbTypeC": {
+    "present": true,
+    "cc1PullDownKOhm": 5.1,
+    "cc2PullDownKOhm": 5.1
+  },
+  "batteryProtection": {
+    "present": true,
+    "ic": "DW01A + FS8205A",
+    "bNegShortedToGnd": false
+  },
+  "pcb": {
+    "minTraceWidthMm": 0.20,
+    "minTraceSpacingMm": 0.15,
+    "minViaDrillMm": 0.30,
+    "minViaPadMm": 0.60,
+    "unpluggedViaInNormalSmdPad": false,
+    "minSolderMaskDamMm": 0.12,
+    "edgeMode": "cnc",
+    "copperToEdgeMm": 0.40,
+    "silkLineWidthMm": 0.15,
+    "silkTextHeightMm": 1.00,
+    "padToSilkMm": 0.20
+  },
+  "bom": [
+    { "designator": "J1", "mpn": "TYPE-C-31-M-12", "lcsc": "C165948", "value": "USB-C 16P", "partClass": "Extended Part" },
+    { "designator": "U1", "mpn": "TP4056-42-ESOP8", "lcsc": "C16581", "value": "TP4056", "partClass": "Extended Part" },
+    { "designator": "U2", "mpn": "DW01A_C351410", "lcsc": "C351410", "value": "DW01A", "partClass": "Extended Part" },
+    { "designator": "Q3", "mpn": "FS8205A_C16052", "lcsc": "C16052", "value": "FS8205A", "partClass": "Extended Part" },
+    { "designator": "U3", "mpn": "TLC555CDR", "lcsc": "C6986", "value": "TLC555CDR", "partClass": "Extended Part" },
+    { "designator": "Q1", "mpn": "MMBT3904(RANGE:100-300)", "lcsc": "C20526", "value": "MMBT3904", "partClass": "Basic Part" },
+    { "designator": "Q2", "mpn": "MMBT3904(RANGE:100-300)", "lcsc": "C20526", "value": "MMBT3904", "partClass": "Basic Part" },
+    { "designator": "J2", "mpn": "S2B-PH-SM4-TB(LF)(SN)", "lcsc": "C295747", "value": "PH2.0-2P", "partClass": "Extended Part" },
+    { "designator": "SW1", "mpn": "MSK12C02", "lcsc": "C431540", "value": "MSK12C02", "partClass": "Extended Part" },
+    { "designator": "LED1", "mpn": "NCD0805R1", "lcsc": "C84256", "value": "Red", "partClass": "Basic Part", "anodePin": "2", "cathodePin": "1" },
+    { "designator": "LED2", "mpn": "KT-0805G", "lcsc": "C2297", "value": "Green", "partClass": "Basic Part", "anodePin": "1", "cathodePin": "2" },
+    { "designator": "LED3", "mpn": "KT-0805Y", "lcsc": "C2296", "value": "Yellow", "partClass": "Basic Part", "anodePin": "1", "cathodePin": "2" },
+    { "designator": "LED4", "mpn": "KT-0805Y", "lcsc": "C2296", "value": "Yellow", "partClass": "Basic Part", "anodePin": "1", "cathodePin": "2" },
+    { "designator": "R1", "mpn": "0805W8F5101T5E", "lcsc": "C27834", "value": "5.1kΩ", "ohms": 5100, "partClass": "Basic Part" },
+    { "designator": "R2", "mpn": "0805W8F5101T5E", "lcsc": "C27834", "value": "5.1kΩ", "ohms": 5100, "partClass": "Basic Part" },
+    { "designator": "R3", "mpn": "0805W8F2201T5E", "lcsc": "C17520", "value": "2.2kΩ", "ohms": 2200, "partClass": "Basic Part" },
+    { "designator": "R4", "mpn": "0805W8F1001T5E", "lcsc": "C17513", "value": "1kΩ", "ohms": 1000, "partClass": "Basic Part" },
+    { "designator": "R5", "mpn": "0805W8F1001T5E", "lcsc": "C17513", "value": "1kΩ", "ohms": 1000, "partClass": "Basic Part" },
+    { "designator": "R6", "mpn": "0805W8F1000T5E", "lcsc": "C17408", "value": "100Ω", "ohms": 100, "partClass": "Basic Part" },
+    { "designator": "R7", "mpn": "0805W8F1001T5E", "lcsc": "C17513", "value": "1kΩ", "ohms": 1000, "partClass": "Basic Part" },
+    { "designator": "R8", "mpn": "0805W8F1002T5E_C17414", "lcsc": "C17414", "value": "10kΩ", "ohms": 10000, "partClass": "Basic Part" },
+    { "designator": "R9", "mpn": "0805W8F2203T5E", "lcsc": "C17556", "value": "220kΩ", "ohms": 220000, "partClass": "Basic Part" },
+    { "designator": "R10", "mpn": "0805W8F220JT5E", "lcsc": "C17561", "value": "22Ω", "ohms": 22, "partClass": "Basic Part" },
+    { "designator": "R11", "mpn": "0805W8F1000T5E", "lcsc": "C17408", "value": "100Ω", "ohms": 100, "partClass": "Basic Part" },
+    { "designator": "R12", "mpn": "0805W8F1000T5E", "lcsc": "C17408", "value": "100Ω", "ohms": 100, "partClass": "Basic Part" },
+    { "designator": "C1", "mpn": "CL21A106KAYNNNE_C15850", "lcsc": "C15850", "value": "10uF", "partClass": "Basic Part" },
+    { "designator": "C2", "mpn": "CL21A106KAYNNNE_C15850", "lcsc": "C15850", "value": "10uF", "partClass": "Basic Part" },
+    { "designator": "C3", "mpn": "CL21B104KCFNNNE", "lcsc": "C28233", "value": "100nF", "partClass": "Basic Part" },
+    { "designator": "C4", "mpn": "CL21B104KCFNNNE", "lcsc": "C28233", "value": "100nF", "partClass": "Basic Part" },
+    { "designator": "C5", "mpn": "CL21B103KBANNNC", "lcsc": "C1710", "value": "10nF", "partClass": "Basic Part" },
+    { "designator": "C6", "mpn": "RVT1A221M0605", "lcsc": "C3345", "value": "220uF/10V", "partClass": "Extended Part" }
+  ]
+}
