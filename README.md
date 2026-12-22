@@ -19,6 +19,7 @@
 | G5 | 离线 DFM 与电气红线检查器 | 零第三方依赖 Python 脚本，可自动放行正例并拦截全部反例 | `scripts/check_dfm_rules.py` / 案例 2 | ✅ 已完成 |
 | G6 | 真实硬件设计参数与极性审计 | 对「1S 锂电 Type-C 充电 555 呼吸灯板」进行真实充电电流、呼吸周期、达林顿负载率、LED 极性与引脚覆盖率审计 | `tests/fixtures/555_breathing_led_spec.json` / 案例 3 | ✅ 已完成 |
 | G7 | 跨平台开源交付 | 公开仓库、中文 README、目标验收表、连续 Commit 记录、至少 3 个可运行测试案例 | 本仓库 (`Aki-Autumn/jlc-easyeda-pro-skill`) + `tests/run_all.py` | ✅ 已完成 |
+| G8 | 真实 JLCEDA Pro 全流程闭环 | 从零新建工程跑通 31 器件原理图 + 58×36mm PCB + 自动布线 + 双面铺铜 + DRC=0 + 导出 Gerber/BOM/CPL | [`examples/555-breathing-led/`](examples/555-breathing-led/README.md) | ✅ 已完成 |
 
 ---
 

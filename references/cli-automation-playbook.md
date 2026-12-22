@@ -76,3 +76,7 @@
 12. **警惕 `sch_SourcePrimitiveComponent.update` 丢失器件绑定**：在 v4.1.128 上仅传 `{ primitiveId, x, y }` 调用 `update` 后，DRC 曾报出 `MISSDEVICE` + `MISSFOOTPRINT`。如需移动已放置器件，优先通过画布 API 移动，或在重绘脚本中删除并重新 `add`。
 13. **`SHOWDANDLING` 警告不容忽视**：实测曾成功揪出 `Q1.E (Q2_B)` 与 `Q2.C (Q_COLL)` 的垂直短桩恰好在末端 `y=375` 相触并网的隐蔽短路！**每一条 `SHOWDANDLING` 都必须追查到底**。
 14. **ONLINE 模式下 `getByLcscIds` 与 `Board1` 冷启动**：刚 `openProject` 后 `getByLcscIds(cid)` 可能短暂为空，传入 `sysLib` 更稳（且单 ID 返回单个对象而非数组）；云端新建工程后 `getAllBoardsInfo()` 可能尚未同步出默认 `Board1`，建完后务必查重并清理游离图页。
+15. **`ULTRA_FAST` 自动布线与缝合孔时序**：
+    - `startAutoRouting` 即使 31 颗器件也会跑满迭代（实测 ~120s），轮询超时不要提前铺铜！必须等到 `state === 'completed'`（`progress === 100`）后再继续。
+    - **GND 缝合过孔必须在自动布线完成后再补放**（且检查与既有走线的间距），提前盲放容易撞上布线引擎后续提交的走线，引发 `Safe Spacing` 违规。
+    - 修复零星 `No Connection` 时，先查 `getRatlines()` 与断开坐标（有时两段同网 `GND` 线只差亚 mil），补短线+过孔后务必重建双面 `GND` 铺铜并重跑 `PCB_Drc.checkDetailed()` 直到 `totalCount === 0`。
