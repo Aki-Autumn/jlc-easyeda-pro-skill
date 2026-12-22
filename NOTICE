@@ -1,0 +1,16 @@
+jlc-easyeda-pro-skill
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party attributions:
+1. scripts/detect-easyeda-cli.sh, scripts/detect-easyeda-cli.ps1, and
+   scripts/detect-easyeda-cli.cmd are reused from:
+   https://github.com/easyeda/easyeda-cli-skill
+   Licensed under the Apache License, Version 2.0.
+
+2. CLI workflow conventions and PCB/schematic engineering rules incorporate
+   ideas and publicly documented engineering practices from:
+   - https://github.com/easyeda/easyeda-cli-skill (Apache-2.0)
+   - https://github.com/zhoushoujianwork/easyeda-agent (MIT License)
+   - JLCPCB / JLC / JLCEDA Pro official documentation
+     (jlc.com, jlc-smt.com, jlcpcb.com, prodocs.lceda.cn)
